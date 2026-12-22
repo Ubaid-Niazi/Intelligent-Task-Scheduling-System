@@ -1,0 +1,18 @@
+FINAL SUBMISSION CHECKLIST
+
+[ ] Add all group members' registration numbers to Project_Report.pdf.
+[ ] Add each member's actual individual contribution to Project_Report.pdf.
+[ ] Create/publish one public GitHub repository; include source, data, benchmark results, charts and README.
+[ ] Add verified GitHub URL to Project_Report.pdf.
+[ ] Publish one professional LinkedIn project post with project title, summary, structures, key findings, screenshot/chart and GitHub link.
+[ ] Add verified LinkedIn post URL and screenshot to Project_Report.pdf.
+[ ] Confirm both links are publicly accessible.
+[ ] Submit report PDF, C++ source, test data/generator, raw benchmark results, charts and 5–8 slide presentation.
+[ ] Ensure every group member participates in demonstration and viva.
+
+The C++ source files from the reviewed ZIP have been preserved without edits.
+
+Confirmed Assignment 04 group:
+- Muhammad Ubaid Ullah Khan — 015384/BSSE/F25
+- Syed Shafi Ullah — 015517/BSSE/F25
+- Abd Ullah — 015476/BSSE/F25
